@@ -6,9 +6,9 @@ export function SiteFooter() {
     <footer className="mt-24 border-t border-border bg-ebony text-ivory">
       <div className="mx-auto max-w-7xl px-6 py-16 grid gap-12 md:grid-cols-4">
         <div className="md:col-span-2">
-          <h3 className="font-serif text-3xl mb-4">
-            Sandales<span className="italic text-brass">Class</span>
-          </h3>
+          <div className="mb-4">
+            <img src="/logo-footer.png" alt="Sandales Class" className="h-16 md:h-20 w-auto object-contain" />
+          </div>
           <p className="text-sm text-ivory/70 max-w-sm leading-relaxed">
             L'adresse de référence à Cotonou pour l'homme élégant. Sandales, mocassins et souliers en véritable cuir.
           </p>

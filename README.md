@@ -1320,15 +1320,7 @@ L'objectif n'est pas seulement de créer un beau site.
 
 L'objectif est de créer le début d'un véritable SYSTÈME DE COMMERCE DIGITAL pour Sandales Class.
 
-This project was built with [Lovable](https://lovable.dev).
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9bbb8cee-4bf0-44b8-8419-df57902a89f0).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 

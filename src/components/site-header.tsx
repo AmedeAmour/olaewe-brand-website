@@ -15,7 +15,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-background">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
         <button
           className="md:hidden -ml-2 p-2"
@@ -25,8 +25,8 @@ export function SiteHeader() {
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
 
-        <Link to="/" className="font-serif text-xl font-semibold tracking-tight md:text-2xl">
-          Sandales<span className="italic text-cognac">Class</span>
+        <Link to="/" className="flex items-center gap-2">
+          <img src="/logo-header.png" alt="Sandales Class" className="h-8 md:h-12 w-auto object-contain" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
