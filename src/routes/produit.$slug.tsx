@@ -11,10 +11,10 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/produit/$slug")({
   head: ({ params }) => ({
     meta: [
-      { title: `${slugToTitle(params.slug)} — Sandales Class` },
-      { name: "description", content: `Découvrez ${slugToTitle(params.slug)} chez Sandales Class Cotonou.` },
-      { property: "og:title", content: `${slugToTitle(params.slug)} — Sandales Class` },
-      { property: "og:description", content: "Chaussure en véritable cuir — Sandales Class Cotonou." },
+      { title: `${slugToTitle(params.slug)} — Olaewe Brand` },
+      { name: "description", content: `Découvrez ${slugToTitle(params.slug)} chez Olaewe Brand Porto-Novo.` },
+      { property: "og:title", content: `${slugToTitle(params.slug)} — Olaewe Brand` },
+      { property: "og:description", content: "Chaussure en véritable cuir — Olaewe Brand Porto-Novo." },
     ],
   }),
   component: ProductPage,

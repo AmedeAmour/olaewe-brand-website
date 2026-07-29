@@ -1,8 +1,8 @@
-export const WHATSAPP_NUMBER = "22901963041 59".replace(/\s/g, "");
-export const WHATSAPP_DISPLAY = "+229 01 96 30 41 59";
-export const SHOP_NAME = "Sandales Class";
+export const WHATSAPP_NUMBER = "22990840265".replace(/\s/g, "");
+export const WHATSAPP_DISPLAY = "+229 90 84 02 65";
+export const SHOP_NAME = "Olaewe Brand";
 export const SHOP_ADDRESS =
-  "Cotonou — Rue pavée de la Pharmacie de l'Étoile, rue après le restaurant Saveurs du Bénin.";
+  "Bénin, Porto-Novo, Benin";
 
 export function whatsappUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;

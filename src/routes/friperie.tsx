@@ -6,9 +6,9 @@ import { ProductCard } from "@/components/product-card";
 export const Route = createFileRoute("/friperie")({
   head: () => ({
     meta: [
-      { title: "Friperie & Arrivages — Sandales Class" },
-      { name: "description", content: "Pièces uniques et arrivages friperie à Cotonou. Modèles authentiques en quantité limitée." },
-      { property: "og:title", content: "Friperie & Arrivages — Sandales Class" },
+      { title: "Friperie & Arrivages — Olaewe Brand" },
+      { name: "description", content: "Pièces uniques et arrivages friperie à Porto-Novo. Modèles authentiques en quantité limitée." },
+      { property: "og:title", content: "Friperie & Arrivages — Olaewe Brand" },
       { property: "og:description", content: "Chaussures en cuir uniques, arrivages limités." },
     ],
   }),

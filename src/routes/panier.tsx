@@ -6,9 +6,9 @@ import { formatFCFA } from "@/lib/format";
 export const Route = createFileRoute("/panier")({
   head: () => ({
     meta: [
-      { title: "Mon panier — Sandales Class" },
-      { name: "description", content: "Votre panier chez Sandales Class." },
-      { property: "og:title", content: "Mon panier — Sandales Class" },
+      { title: "Mon panier — Olaewe Brand" },
+      { name: "description", content: "Votre panier chez Olaewe Brand." },
+      { property: "og:title", content: "Mon panier — Olaewe Brand" },
       { property: "og:description", content: "Consultez et modifiez votre panier avant commande." },
       { name: "robots", content: "noindex" },
     ],

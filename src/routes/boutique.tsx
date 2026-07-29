@@ -7,10 +7,10 @@ import { ProductCard } from "@/components/product-card";
 export const Route = createFileRoute("/boutique")({
   head: () => ({
     meta: [
-      { title: "Boutique — Sandales Class Cotonou" },
+      { title: "Boutique — Olaewe Brand Porto-Novo" },
       { name: "description", content: "Toutes nos sandales, mocassins et souliers en véritable cuir pour homme." },
-      { property: "og:title", content: "Boutique Sandales Class" },
-      { property: "og:description", content: "Sandales, mocassins et souliers en cuir à Cotonou." },
+      { property: "og:title", content: "Boutique Olaewe Brand" },
+      { property: "og:description", content: "Sandales, mocassins et souliers en cuir à Porto-Novo." },
     ],
   }),
   validateSearch: (s) => ({ cat: typeof s.cat === "string" ? s.cat : undefined }),
@@ -50,7 +50,7 @@ function Boutique() {
         <span className="eyebrow text-cognac">Boutique</span>
         <h1 className="mt-3 font-serif text-4xl md:text-6xl">Toutes nos chaussures</h1>
         <p className="mt-3 max-w-xl text-muted-foreground">
-          Sandales, mocassins et souliers pour homme — véritable cuir, sélection à Cotonou.
+          Sandales, mocassins et souliers pour homme — véritable cuir, sélection à Porto-Novo.
         </p>
       </header>
 

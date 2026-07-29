@@ -1,7 +1,7 @@
 import { whatsappUrl } from "@/lib/whatsapp";
 
 export function WhatsAppFloat() {
-  const href = whatsappUrl("Bonjour Sandales Class, j'ai une question sur vos modèles.");
+  const href = whatsappUrl("Bonjour Olaewe Brand, j'ai une question sur vos modèles.");
   return (
     <a
       href={href}

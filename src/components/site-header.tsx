@@ -26,7 +26,7 @@ export function SiteHeader() {
         </button>
 
         <Link to="/" className="flex items-center gap-2">
-          <img src="/logo-header.png" alt="Sandales Class" className="h-8 md:h-12 w-auto object-contain" />
+          <img src="/logo-header.png" alt="Olaewe Brand" className="h-8 md:h-12 w-auto object-contain" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">

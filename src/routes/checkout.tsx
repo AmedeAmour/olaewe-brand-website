@@ -11,9 +11,9 @@ import { MessageCircle } from "lucide-react";
 export const Route = createFileRoute("/checkout")({
   head: () => ({
     meta: [
-      { title: "Commande — Sandales Class" },
-      { name: "description", content: "Finalisez votre commande chez Sandales Class." },
-      { property: "og:title", content: "Commande — Sandales Class" },
+      { title: "Commande — Olaewe Brand" },
+      { name: "description", content: "Finalisez votre commande chez Olaewe Brand." },
+      { property: "og:title", content: "Commande — Olaewe Brand" },
       { property: "og:description", content: "Renseignez vos coordonnées de livraison." },
       { name: "robots", content: "noindex" },
     ],
@@ -26,7 +26,7 @@ const DELIVERY_ZONES: { key: string; label: string; fee: number }[] = [
   { key: "calavi", label: "Abomey-Calavi", fee: 2000 },
   { key: "porto-novo", label: "Porto-Novo", fee: 3000 },
   { key: "autre", label: "Autre ville du Bénin", fee: 5000 },
-  { key: "boutique", label: "Retrait en boutique (Cotonou)", fee: 0 },
+  { key: "boutique", label: "Retrait en boutique (Porto-Novo)", fee: 0 },
 ];
 
 const schema = z.object({
@@ -57,7 +57,7 @@ function Checkout() {
       phone: "",
       whatsapp: "",
       email: "",
-      city: zone.key === "boutique" ? "Cotonou" : "",
+      city: zone.key === "boutique" ? "Porto-Novo" : "",
       neighborhood: "",
       address: "",
       instructions: "",

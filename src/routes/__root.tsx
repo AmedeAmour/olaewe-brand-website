@@ -63,18 +63,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sandales Class — Chaussures homme en cuir à Cotonou" },
+      { title: "Olaewe Brand — Chaussures homme en cuir à Porto-Novo" },
       {
         name: "description",
         content:
-          "Sandales, mocassins et souliers en véritable cuir pour homme à Cotonou. L'élégance commence par vos chaussures.",
+          "OLAEWE est une marque majestueuse du Royaume de Dahomey. Elle allie luxe, modernité, culture et tradition Africaine.",
       },
-      { name: "author", content: "Sandales Class" },
-      { property: "og:title", content: "Sandales Class — Chaussures homme en cuir à Cotonou" },
+      { name: "author", content: "Olaewe Brand" },
+      { property: "og:title", content: "Olaewe Brand — Chaussures homme en cuir à Porto-Novo" },
       {
         property: "og:description",
         content:
-          "Sandales, mocassins et souliers en véritable cuir pour homme. Boutique premium à Cotonou, Bénin.",
+          "OLAEWE est une marque majestueuse du Royaume de Dahomey. Elle allie luxe, modernité, culture et tradition Africaine.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

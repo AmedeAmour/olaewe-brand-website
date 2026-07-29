@@ -9,17 +9,17 @@ import { whatsappUrl, WHATSAPP_DISPLAY, SHOP_ADDRESS } from "@/lib/whatsapp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sandales Class — Chaussures homme en cuir à Cotonou" },
+      { title: "Olaewe Brand — Chaussures homme en cuir à Porto-Novo" },
       {
         name: "description",
         content:
-          "Découvrez notre sélection de sandales, mocassins et souliers en véritable cuir pour homme. Livraison à Cotonou et partout au Bénin.",
+          "OLAEWE est une marque majestueuse du Royaume de Dahomey. Elle allie luxe, modernité, culture et tradition Africaine.",
       },
-      { property: "og:title", content: "Sandales Class — Chaussures homme en cuir" },
+      { property: "og:title", content: "Olaewe Brand — Chaussures homme en cuir" },
       {
         property: "og:description",
         content:
-          "Sandales, mocassins et souliers en véritable cuir. Boutique à Cotonou, Bénin.",
+          "OLAEWE est une marque majestueuse du Royaume de Dahomey. Elle allie luxe, modernité, culture et tradition Africaine.",
       },
     ],
   }),
@@ -46,7 +46,7 @@ function Home() {
       <section className="relative h-[90vh] min-h-[600px] w-full overflow-hidden bg-ebony">
         <img
           src={heroImage}
-          alt="Sandales en cuir cognac Sandales Class"
+          alt="Sandales en cuir cognac Olaewe Brand"
           width={1920}
           height={1280}
           className="absolute inset-0 h-full w-full object-cover opacity-90"
@@ -54,7 +54,7 @@ function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-ebony/80 via-ebony/40 to-transparent" />
         <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-6">
           <div className="max-w-2xl animate-fade-up text-ivory">
-            <span className="eyebrow text-brass">Sandales Class — Cotonou</span>
+            <span className="eyebrow text-brass">Olaewe Brand — Porto-Novo</span>
             <h1 className="mt-6 font-serif text-5xl leading-[0.95] text-balance md:text-7xl lg:text-8xl">
               L'élégance commence par vos <span className="italic">chaussures.</span>
             </h1>
@@ -67,7 +67,7 @@ function Home() {
                 Découvrir la collection <ArrowRight className="size-4" />
               </Link>
               <a
-                href={whatsappUrl("Bonjour Sandales Class, je souhaite passer commande.")}
+                href={whatsappUrl("Bonjour Olaewe Brand, je souhaite passer commande.")}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-whatsapp"
@@ -159,7 +159,7 @@ function Home() {
           <div>
             <span className="eyebrow text-brass">Nous trouver</span>
             <h2 className="mt-3 font-serif text-4xl md:text-5xl">
-              Une boutique au cœur de Cotonou
+              Une boutique au cœur de Porto-Novo
             </h2>
             <p className="mt-6 text-lg text-ivory/80 leading-relaxed max-w-md">
               {SHOP_ADDRESS}
@@ -169,7 +169,7 @@ function Home() {
                 <MapPin className="size-5 text-brass shrink-0 mt-0.5" />
                 <div>
                   <p className="eyebrow text-ivory/60 mb-1">Adresse</p>
-                  <p>Cotonou, Bénin</p>
+                  <p>Porto-Novo, Bénin</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -182,7 +182,7 @@ function Home() {
             </div>
             <div className="mt-10 flex flex-wrap gap-3">
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Pharmacie+de+l'Étoile+Cotonou"
+                href="https://www.google.com/maps/search/?api=1&query=Porto-Novo+Benin"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-outline text-ivory"
@@ -190,7 +190,7 @@ function Home() {
                 Itinéraire Google Maps
               </a>
               <a
-                href={whatsappUrl("Bonjour Sandales Class, je souhaite passer en boutique.")}
+                href={whatsappUrl("Bonjour Olaewe Brand, je souhaite passer en boutique.")}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-whatsapp"
@@ -201,9 +201,9 @@ function Home() {
           </div>
           <div className="aspect-square bg-secondary/10 overflow-hidden">
             <iframe
-              title="Carte de Cotonou"
+              title="Carte de Porto-Novo"
               className="h-full w-full grayscale"
-              src="https://www.google.com/maps?q=Cotonou+Benin&output=embed"
+              src="https://www.google.com/maps?q=Porto-Novo+Benin&output=embed"
               loading="lazy"
             />
           </div>

@@ -4,10 +4,10 @@ import { ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/a-propos")({
   head: () => ({
     meta: [
-      { title: "À propos — Sandales Class Cotonou" },
+      { title: "À propos — Olaewe Brand Porto-Novo" },
       { name: "description", content: "Notre passion pour l'élégance masculine, notre exigence de qualité, notre sélection de chaussures en véritable cuir." },
-      { property: "og:title", content: "À propos — Sandales Class" },
-      { property: "og:description", content: "Sandales Class, chaussures homme en cuir à Cotonou." },
+      { property: "og:title", content: "À propos — Olaewe Brand" },
+      { property: "og:description", content: "Olaewe Brand, chaussures homme en cuir à Porto-Novo." },
     ],
   }),
   component: About,
@@ -23,7 +23,7 @@ function About() {
 
       <div className="mt-10 space-y-6 text-lg leading-relaxed text-muted-foreground">
         <p>
-          Sandales Class est une boutique de chaussures pour homme basée à Cotonou, spécialisée
+          Olaewe Brand est une boutique de chaussures pour homme basée à Porto-Novo, spécialisée
           dans les sandales, mocassins et souliers en véritable cuir.
         </p>
         <p>
